@@ -1,0 +1,4 @@
+numpy>=1.24
+scipy>=1.9
+matplotlib>=3.7   # only needed for: python3 scripts/reproduce.py --figures
+# pdftotext (poppler-utils) is used to read the sibling-paper PDF
